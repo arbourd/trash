@@ -1,10 +1,10 @@
-# trash
 
 > [!WARNING]
 >
-> On macOS 15 or later, use the [built-in `/usr/bin/trash`][macos-trash].
->
-> Trash is deprecated and will be archived soon.
+> This project is archived. On macOS 15 or later, use the
+> built-in [`/usr/bin/trash`][macos-trash].
+
+# trash
 
 [macos-trash]: https://keith.github.io/xcode-man-pages/trash.8.html
 
